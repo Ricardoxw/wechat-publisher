@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+*.egg-info/
+dist/
+build/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# 微信 Cookies 和配置
+.wechat_cookies.json
+config.json
+*.local.json
+
+# 测试输出
+output/
+*.html
+test_*.txt
+
+# 日志
+*.log
+
+# OpenClaw 本地配置
+.openclaw/

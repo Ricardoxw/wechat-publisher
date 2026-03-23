@@ -1,0 +1,9 @@
+{
+  "include": ["src/**/*.py", "*.md", "requirements.txt"],
+  "exclude": [
+    "__pycache__",
+    "*.pyc",
+    ".wechat_token_cache.json",
+    "config.json"
+  ]
+}
